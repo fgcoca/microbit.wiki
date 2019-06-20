@@ -4,9 +4,9 @@ Hola
 
 ## Contenido
 
-| Vídeo | Nombre  |
+| Capitulo | Nombre  |
 |-------|---------|
-| 1 | []() |
+| 1 | [Descripción del hardware]() |
 | 2 | []() |
 | 3 | []() |
 | 4 | []() |
