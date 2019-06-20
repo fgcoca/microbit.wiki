@@ -6,7 +6,7 @@ Hola
 
 | Capitulo | Nombre  |
 |-------|---------|
-| 1 | [Descripción del hardware]() |
+| 1 | [Descripción del hardware](https://github.com/fgcoca/microbit/wiki/1---Descripci%C3%B3n-del-hardware) |
 | 2 | []() |
 | 3 | []() |
 | 4 | []() |
