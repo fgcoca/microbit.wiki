@@ -49,7 +49,7 @@ Hay dos botones en la parte frontal de micro:bit y uno en la parte posterior.
 
 ![](https://github.com/fgcoca/microbit/blob/master/1-Hardware/Botones.png)
 
-El botón posterior de reset está conectado al interfaz KL26 y al procesador nRF51 por lo que si lo pulsamos el sisttema se reinicia tanto si está alimentado por bateria como por USB. 
+El botón posterior de reset está conectado al interfaz KL26 y al procesador nRF51, por lo que si lo pulsamos el sistema se reinicia, tanto si está alimentado por bateria como por USB. 
 
 Los botones frontales A y B son de propósito general para aplicaciones de usuario. Pueden trabajar con pulsaciones cortas, largas o en modo detección de pulsación A+B. Los botones están conectados mediante una resistencia de pullup a positivo de forma que con el botón sin pulsar tenemos un '1' lógico y cuando pulsamos un '0' lógico. Estos botones están conectados a los pines GPIO por lo que son accesibles externamente. 
 
@@ -59,7 +59,23 @@ Los botones frontales A y B son de propósito general para aplicaciones de usuar
 | Antirrebotes | Por software para los botones A y B con periodo de 54ms |
 | Pullup | Botones A y B: 4K7 externas y Reset 10K |
 
+# *Pantalla*
 
+![](https://github.com/fgcoca/microbit/blob/master/1-Hardware/Pantalla.png)
+
+La pantalla es una matriz de LEDs dispuesta en 5 filas por 5 columnas que se conecta cómo una matriz de 3 filas y 9 columnas. El estado de la matriz se actualiza por software a alta velocidad para que el usuario no detecte parpadeo. Esta matriz de LEDs también se usa para detectar la luz ambiente, muestreando repetidamente el tiempo de caída de tensión en los pines de los LEDs, siendo esta proporcional a la luz ambiente. 
+
+| Item | Descripción |
+| ---------- | ---------- |
+| Tipo | LED rojo SMD |
+| Estructura física | Matriz de 5x5 |
+| Estructura eléctrica | Matriz de 3x9 |
+| Control de intensidad luminosa | 10 pasos |
+| Sensor de luz ambiente | Estimación a través de algoritmo de software |
+| Rango de sensibilidad | 10 niveles desde oscuro a luminosidad máxima |
+| Color | centro del rojo (700nm) |
+
+# *Sensor de movimiento*
 
 | Item | Descripción |
 | ---------- | ---------- |
