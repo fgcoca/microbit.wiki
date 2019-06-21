@@ -15,7 +15,9 @@ BBC micro:bit se puede programar de varias formas,
 
 Aquí vamos a usar principalmente micropython y Roberta, aunque se darán pinceladas con otros entornos. También abordaremos en su momento el tema IoT utiliando la placa micro:bit.
 
-Por ahora, y aunque pueda parecer muy avanzado para comenzar, vamos a describir cómo primera entrada una descripción del hardware con el que vamos a trabajar para posteriormente abordar el tema de las aplicaciones.
+Por ahora, y aunque pueda parecer muy avanzado para comenzar, vamos a describir cómo primera entrada una descripción del hardware [(ver descripción gráfica)](https://github.com/fgcoca/microbit) con el que vamos a trabajar para posteriormente abordar el tema de las aplicaciones.
+
+Comenzamos...
 
 ## Contenido
 
