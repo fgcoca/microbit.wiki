@@ -13,5 +13,34 @@ El procesador de aplicaciones nRF51 es el encargado de ejecutar los programas de
 | Velocidad | 16MHz |
 
 # *Comunicación Bluetooth*
+El transmisor de 2.4GHz es compatible con las comunicaciones Bluetooth a través del Nordic S110 SoftDevice. 
 
+| Item | Descripción |
+| ---------- | ---------- |
+| Stack | Bluetooth 4.1 con bluetooth de baja energia |
+| Banda | 2.4GHz ISM (Industrial, Scientific and Medical) 2.4GHz..2.41GHz |
+| Canales | 50 canales de 2MHz, utilizados 40 (0 a 39), 3 canales de publicidad (37,38,39) |
+| Sesibilidad | En modo bluetooth de baja energia -93dBm |
+| Potencia de transmisión | De -20dBM a 4dBm en pasos de 4 dB|
 
+# *Radio comunicaciones de bajo nivel*
+El transmisor de 2.4GHz es compatible con una serie de estándares de comunicaciones de radio, como el protocolo propietario Nordic Gazell. Este protocolo proporciona una interfaz de difusión de pequeños paquetes de radio entre otros dispositivos que admiten este protocolo.
+| Item | Descripción |
+| ---------- | ---------- |
+| Protocolo | [Nordic Gazell](https://devzone.nordicsemi.com/documentation/nrf51/4.3.0/html/group__gzll__02__user__guide.html) |
+| Banda de frecuencias | 2.4GHz |
+| Velocidad del canal | 1Mbps o 2Mbps |
+| Encriptación | No |
+| Canales | 101 (0..100) |
+| Codigos de grupo | 255 |
+| Potencia de transmisión | Ocho valores de usuario configurables desde 0(-30dbm) hasta 7 (+4dbm) |
+| Tamaño de carga | 32 estándar y 255 si se reconfigura |
+
+Payload size	
+| Item | Descripción |
+| ---------- | ---------- |
+| Modelo | []() |
+| Modelo | []() |
+| Modelo | []() |
+| Modelo | []() |
+| Modelo | []() |
