@@ -1,5 +1,7 @@
 # Tutorial de Micro:bit
 
+![](https://github.com/fgcoca/microbit/blob/master/Portada/microbit.png)
+
 BBC micro:bit es una pacla programable de 4x5 cm de código abierto que permite aprender a programar de una forma fácil y divertida que está al alcance de todos.
 
 Dado que incorpora muchos sensores es posible realizar una cantidad importante de proyectos disponiendo solamente de la placa.
