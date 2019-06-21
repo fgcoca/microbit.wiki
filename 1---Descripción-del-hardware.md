@@ -44,6 +44,20 @@ El transmisor de 2.4GHz es compatible con una serie de estándares de comunicaci
 | Potencia de transmisión | Ocho valores de usuario configurables desde 0(-30dbm) hasta 7 (+4dbm) |
 | Tamaño de carga | 32 estándar y 255 si se reconfigura |
 
+# *Botones*
+Hay dos botones en la parte frontal de micro:bit y uno en la parte posterior.
+
+![](https://github.com/fgcoca/microbit/blob/master/1-Hardware/Botones.png)
+
+El botón posterior de reset está conectado al interfaz KL26 y al procesador nRF51 por lo que si lo pulsamos el sisttema se reinicia tanto si está alimentado por bateria como por USB. 
+
+Los botones frontales A y B son de propósito general para aplicaciones de usuario. Pueden trabajar con pulsaciones cortas, largas o en modo detección de pulsación A+B. Los botones están conectados mediante una resistencia de pullup a positivo de forma que con el botón sin pulsar tenemos un '1' lógico y cuando pulsamos un '0' lógico. Estos botones están conectados a los pines GPIO por lo que son accesibles externamente. 
+
+| Item | Descripción |
+| ---------- | ---------- |
+| Tipo | Botones pulsadores |
+| Antirrebotes | Por software para los botones A y B con periodo de 54ms |
+| Pullup | Botones A y B: 4K7 externas y Reset 10K |
 
 
 
