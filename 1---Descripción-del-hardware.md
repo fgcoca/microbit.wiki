@@ -12,7 +12,13 @@ El procesador de aplicaciones nRF51 es el encargado de ejecutar los programas de
 | Memoria RAM | 16KB |
 | Velocidad | 16MHz |
 
-# *Comunicación Bluetooth*
+# *Comunicaciones*
+Formadas por el transmisor incluido en el procesador y la antena.
+
+![](https://github.com/fgcoca/microbit/blob/master/1-Hardware/Comunicaciones.png)
+
+* *Bluetooth*
+
 El transmisor de 2.4GHz es compatible con las comunicaciones Bluetooth a través del Nordic S110 SoftDevice. 
 
 | Item | Descripción |
@@ -23,8 +29,10 @@ El transmisor de 2.4GHz es compatible con las comunicaciones Bluetooth a través
 | Sesibilidad | En modo bluetooth de baja energia -93dBm |
 | Potencia de transmisión | De -20dBM a 4dBm en pasos de 4 dB|
 
-# *Radio comunicaciones de bajo nivel*
+* *Radio de bajo nivel*
+
 El transmisor de 2.4GHz es compatible con una serie de estándares de comunicaciones de radio, como el protocolo propietario Nordic Gazell. Este protocolo proporciona una interfaz de difusión de pequeños paquetes de radio entre otros dispositivos que admiten este protocolo.
+
 | Item | Descripción |
 | ---------- | ---------- |
 | Protocolo | [Nordic Gazell](https://devzone.nordicsemi.com/documentation/nrf51/4.3.0/html/group__gzll__02__user__guide.html) |
@@ -36,7 +44,9 @@ El transmisor de 2.4GHz es compatible con una serie de estándares de comunicaci
 | Potencia de transmisión | Ocho valores de usuario configurables desde 0(-30dbm) hasta 7 (+4dbm) |
 | Tamaño de carga | 32 estándar y 255 si se reconfigura |
 
-Payload size	
+
+
+
 | Item | Descripción |
 | ---------- | ---------- |
 | Modelo | []() |
